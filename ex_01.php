@@ -14,3 +14,5 @@ function calcularFormula($x,$y){
 }
 
 echo "<h1>"."<i> Resultado é:" . calcularFormula(222,444);
+
+?>
